@@ -2,7 +2,8 @@
 
 A custom single-sided PCB implementing an **NE555 astable multivibrator** LED beacon, designed and fabricated in **EasyEDA** as part of *21ECC101J – Electronic System and PCB Design* (Semester II, 2025–26) at SRM Institute of Science and Technology, Kattankulathur.
 
-![3D PCB Render and Layout](images/pcb-3d-and-layout.png)
+![3D PCB Render](images/pcb-3d.png)
+![PCB Layout](images/pcb-layout.png)
 
 ## Overview
 - **Operating Mode:** Astable multivibrator (continuous square-wave output, no external trigger)
