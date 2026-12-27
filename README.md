@@ -35,7 +35,7 @@ $$f = \frac{1.44}{(R_1 + 2R_2) \times C}$$
 | `P1` | Power Connector | 2-pin screw terminal (`VCC` / `GND`) |
 
 ## PCB Copper / Etching Artwork
-![PCB Artwork](pcb-artwork.jpg)
+![PCB Artwork](pcb-artwork.jpeg)
 
 ## Bench Observations & Measurements
 - **Operating range:** 5 V – 9 V DC
