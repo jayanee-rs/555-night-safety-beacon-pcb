@@ -2,8 +2,8 @@
 
 A custom single-sided PCB implementing an **NE555 astable multivibrator** LED beacon, designed and fabricated in **EasyEDA** as part of *21ECC101J – Electronic System and PCB Design* (Semester II, 2025–26) at SRM Institute of Science and Technology, Kattankulathur.
 
-![3D PCB Render](images/pcb-3d.png)
-![PCB Layout](images/pcb-layout.png)
+![3D PCB Render](pcb-3d.png)
+![PCB Layout](pcb-layout.png)
 
 ## Overview
 - **Operating Mode:** Astable multivibrator (continuous square-wave output, no external trigger)
@@ -12,7 +12,7 @@ A custom single-sided PCB implementing an **NE555 astable multivibrator** LED be
 - **Board Fabrication:** Through-hole DIP-8 layout with labeled silkscreen and team markings (`38 35 22`)
 
 ## Circuit Schematic & Operation
-![EasyEDA Schematic](images/schematic.png)
+![EasyEDA Schematic](schematic.png)
 
 1. Timing capacitor charges through `R1` and `R2`.
 2. Once capacitor voltage reaches $\frac{2}{3}V_{CC}$, the 555 Timer discharges it through `R2`.
@@ -35,7 +35,7 @@ $$f = \frac{1.44}{(R_1 + 2R_2) \times C}$$
 | `P1` | Power Connector | 2-pin screw terminal (`VCC` / `GND`) |
 
 ## PCB Copper / Etching Artwork
-![PCB Artwork](images/pcb-artwork.jpg)
+![PCB Artwork](pcb-artwork.jpg)
 
 ## Bench Observations & Measurements
 - **Operating range:** 5 V – 9 V DC
